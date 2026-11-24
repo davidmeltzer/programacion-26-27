@@ -7,14 +7,8 @@
 # Create a decorator 'timer' that measures how long a function takes to run using time.time()
 
 def timer(func):
-    import time
-    def wrapper(*args, **kwargs):
-        inicio = time.time()
-        resultados = func(*args, **kwargs)
-        fin = time.time()
-        print(f"Tiempo transcurrido={fin-inicio}")
-        return resultados
-    return wrapper
+    # 👉 Your code here
+    pass
 
 @timer
 def do_work(maximum):

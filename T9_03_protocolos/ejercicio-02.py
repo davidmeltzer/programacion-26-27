@@ -18,10 +18,8 @@ class WordCollection(Sequence):
         self.words = words
     # Implement __len__ and __getitem__
     # 👉 your code here
-    def __getitem__(self, indice):
-        return self.words[indice]
-    def __len__(self):
-        return len(self.words)
+
+
 
 wc = WordCollection(["apple", "banana", "cherry"])
 assert len(wc) == 3

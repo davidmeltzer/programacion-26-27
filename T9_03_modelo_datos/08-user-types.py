@@ -10,7 +10,6 @@
 from typing import Protocol # A partir de Python 3.9 no usar para otros tipos
 from typing import runtime_checkable
 
-@runtime_checkable # para usar isinstance con tipos de usuario
 class Saludador(Protocol):
     def saluda(self) -> str:
         pass
@@ -30,8 +29,6 @@ def di_hola(entity: Saludador):
 print("Protocolos estáticos:")
 di_hola(Persona())
 di_hola(Perro())
-print(isinstance(Persona(), Saludador))  # ✅ True
-print(isinstance(Perro(), Saludador))  # ✅ True
 
 # Protocolos dinámicos
 

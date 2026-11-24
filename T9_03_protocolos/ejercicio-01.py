@@ -8,8 +8,8 @@
 
 class SquareSubscriptable:
     # 👉 your code here
-    def __getitem__(self, indice):
-        return indice ** 2
+    pass
+
 
 # Sample uses
 s = SquareSubscriptable()

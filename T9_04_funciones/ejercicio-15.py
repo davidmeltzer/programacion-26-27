@@ -12,13 +12,7 @@ def access_control(func):
     # 👉 Your code here
     # Para verificar si una variable existe en el contexto global del script
     # se puede usar la función globals(). Ver: https://docs.python.org/3/library/functions.html#globals
-    def wrapper(*args, **kwargs):
-        if globals().get('user_logged_in') == True:
-            resultados = func(*args, **kwargs)
-        else:
-            print("Acceso denegado")
-    return wrapper
-
+    pass
 
 @access_control
 def get_safe_box_content():
