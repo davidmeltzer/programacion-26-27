@@ -1,0 +1,15 @@
+# Programación - Doble Grado en Ingeniería y Sistemas de Datos e Ingeniería Telemática
+# Programación Multiparadigma para Sistemas de Datos – Grados en Ingeniería de Telecomunicación
+# 2026/2027
+# Archivo: T9_06_modulos/03-objeto-de-modulo/modulo_A.py
+
+
+import sys
+
+nombre_ejecutable = sys.executable
+
+def saludo():
+    print(f"Hola desde modulo_A.py!")
+    print(f"Ejecutable: {nombre_ejecutable}")
+    print(f"__name__ en modulo_A.py: {__name__}")
+    print(f"__file__ en modulo_A.py: {__file__}")
