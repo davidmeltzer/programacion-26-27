@@ -2,9 +2,9 @@
 
 Para abrir los notebooks en Google Colab se pueden usar los siguientes enlaces:
 
-- [01_ejemplo_basico.ipynb](https://colab.research.google.com/github/davidmeltzer/programacion-26-27/tree/main/T9_11_ipython_jupyter/02_jupyter/01_ejemplo_basico.ipynb) [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/davidmeltzer/programacion-26-27/tree/main/T9_11_ipython_jupyter/02_jupyter/01_ejemplo_basico.ipynb)
-- [02_ejemplo_interactivo.ipynb](https://colab.research.google.com/github/davidmeltzer/programacion-26-27/tree/main/T9_11_ipython_jupyter/02_jupyter/02_ejemplo_interactivo.ipynb) [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/davidmeltzer/programacion-26-27/tree/main/T9_11_ipython_jupyter/02_jupyter/02_ejemplo_interactivo.ipynb)
-- [03_ejemplo_a_completar.ipynb](https://colab.research.google.com/github/davidmeltzer/programacion-26-27/tree/main/T9_11_ipython_jupyter/02_jupyter/03_ejemplo_a_completar.ipynb) [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/davidmeltzer/programacion-26-27/tree/main/T9_11_ipython_jupyter/02_jupyter/03_ejemplo_a_completar.ipynb)
+- [01_ejemplo_basico.ipynb](https://colab.research.google.com/github/davidmeltzer/programacion-26-27/blob/main/T9_11_ipython_jupyter/02_jupyter/01_ejemplo_basico.ipynb) [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/davidmeltzer/programacion-26-27/blob/main/T9_11_ipython_jupyter/02_jupyter/01_ejemplo_basico.ipynb)
+- [02_ejemplo_interactivo.ipynb](https://colab.research.google.com/github/davidmeltzer/programacion-26-27/blob/main/T9_11_ipython_jupyter/02_jupyter/02_ejemplo_interactivo.ipynb) [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/davidmeltzer/programacion-26-27/blob/main/T9_11_ipython_jupyter/02_jupyter/02_ejemplo_interactivo.ipynb)
+- [03_ejemplo_a_completar.ipynb](https://colab.research.google.com/github/davidmeltzer/programacion-26-27/blob/main/T9_11_ipython_jupyter/02_jupyter/03_ejemplo_a_completar.ipynb) [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/davidmeltzer/programacion-26-27/blob/main/T9_11_ipython_jupyter/02_jupyter/03_ejemplo_a_completar.ipynb)
 
 
 NOTAS:
